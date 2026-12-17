@@ -1,0 +1,55 @@
+site_name: La théorie musicale, de l'intérieur
+site_description: Guide pour débutants, avec exemples sonores
+copyright: "Sons de piano : <em>Salamander Grand Piano</em> par Alexander Holm, licence <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>"
+
+# Le guide reste à la racine du projet : docs/index.md est un lien vers lui.
+docs_dir: docs
+use_directory_urls: false
+watch:
+  - "Théorie musicale - Guide pour débutants.md"
+
+theme:
+  name: material
+  language: fr
+  features:
+    - navigation.top
+    - toc.follow
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clair
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+extra_javascript:
+  - javascripts/audio.js
+extra_css:
+  - stylesheets/audio.css
+
+# Les liens « ▶ » (#notes=…, #accords=…) ne sont pas de vraies ancres : le script les transforme en boutons.
+validation:
+  anchors: ignore
+  unrecognized_links: ignore

@@ -1,0 +1,18 @@
+# Environnement Python (se recrée avec pip)
+.venv/
+__pycache__/
+*.pyc
+
+# Site généré par « mkdocs build »
+site/
+.cache/
+
+# macOS
+.DS_Store
+
+# Réglages locaux de l'éditeur et de Claude Code
+.vscode/
+.claude/settings.local.json
+
+# Journaux
+*.log
