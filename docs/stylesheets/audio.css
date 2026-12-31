@@ -44,3 +44,21 @@
 .md-typeset .tableau-intervalles td:nth-child(4) {
   min-width: 20em;
 }
+
+/* Une seule page : la colonne de navigation (à gauche) est inutile sur grand écran.
+   Sur petit écran, elle reste dans le menu ☰, qui contient la table des matières. */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary {
+    display: none;
+  }
+}
+
+/* Largeur maximale de la page (61rem par défaut), pour donner plus de place au texte. */
+.md-grid {
+  max-width: 80rem;
+}
+
+/* Table des matières : titres « NIVEAU 1 » à « NIVEAU 8 » en gras. */
+.md-nav--secondary .md-nav__link[href^="#niveau-"] {
+  font-weight: 700;
+}

@@ -52,9 +52,9 @@ Un **degré** (*scale degree*) est le numéro d'une note dans la gamme, en compt
 
 ---
 
-# NIVEAU 1 — Le son : d'où tout vient
+## NIVEAU 1 — Le son : d'où tout vient
 
-## 1.1 Une note, c'est une vitesse de vibration
+### 1.1 Une note, c'est une vitesse de vibration
 
 Un son est une vibration de l'air. Une corde de guitare qui vibre 440 fois par seconde produit ce qu'on appelle un **La** (A) à **440 Hz**. Plus ça vibre vite, plus c'est aigu.
 
@@ -62,7 +62,7 @@ C'est tout. Une « note » n'est qu'un nom donné à une fréquence.
 
 > Le **La 440 Hz** (*A440*, *concert pitch*) est une convention internationale du XXe siècle pour que tous les instruments s'accordent ensemble. Avant, chaque ville ou orchestre avait son propre La.
 
-## 1.2 L'octave : la même note, en plus aigu
+### 1.2 L'octave : la même note, en plus aigu
 
 **Le phénomène** : si l'on double la fréquence (440 → 880 Hz), l'oreille entend… *la même note*, en plus aigu. Ce n'est pas une convention, c'est universel : toutes les cultures humaines perçoivent cette équivalence.
 
@@ -91,7 +91,7 @@ On appelle cela l'**octave** (*octave*). [▶ Do puis Do aigu](#notes=Do,Do5) C'
 
 **Toute la musique se passe à l'intérieur de cet espace entre une note et son double.** La question devient : comment découper cet espace ?
 
-## 1.3 Pourquoi certaines notes « vont ensemble » : les rapports simples
+### 1.3 Pourquoi certaines notes « vont ensemble » : les rapports simples
 
 C'est le cœur de tout. Deux notes jouées ensemble sonnent **douces** (consonantes) quand leurs fréquences forment un **rapport simple**, et **rugueuses** (dissonantes) quand le rapport est compliqué.
 
@@ -119,7 +119,7 @@ C'est le cœur de tout. Deux notes jouées ensemble sonnent **douces** (consonan
 
 > La dissonance n'est pas « mauvaise ». C'est de l'**énergie**. La musique est un jeu entre tension (dissonance) et détente (consonance). Sans tension, pas d'histoire.
 
-## 1.4 La série harmonique : l'accord caché dans chaque note
+### 1.4 La série harmonique : l'accord caché dans chaque note
 
 Quand une corde vibre, elle ne vibre pas seulement sur toute sa longueur. Elle vibre *aussi* en 2 moitiés, en 3 tiers, en 4 quarts… **simultanément**. Chaque note entendue est en réalité un **empilement de fréquences** : la fondamentale × 1, × 2, × 3, × 4, × 5…
 
@@ -154,7 +154,7 @@ Harmonique   Fréquence    Note entendue          Intervalle par rapport au Do
 
 > **L'intuition des autodidactes** : quand un musicien « sent » qu'une note va bien sur un accord, son oreille reconnaît en fait des harmoniques communes. Il entend la physique sans la nommer.
 
-## 1.5 Pourquoi 12 notes ? (et pourquoi 7 parmi elles)
+### 1.5 Pourquoi 12 notes ? (et pourquoi 7 parmi elles)
 
 Les Grecs (l'école de Pythagore) se sont demandé : comment remplir l'octave avec des notes qui sonnent bien ensemble ? Leur idée : utiliser l'intervalle le plus consonant (celui qui sonne doux et stable, sans frottement) après l'octave, la **quinte (×3/2)**, et l'empiler.
 
@@ -191,7 +191,7 @@ Après **12 quintes**, on retombe *presque* exactement sur la note de départ (7
 
 Pourquoi 7 est-il un bon nombre ? Parce qu'avec 7 notes issues de quintes, on obtient un mélange idéal : assez de notes consonantes entre elles pour la stabilité, et juste **deux demi-tons** (Mi-Fa et Si-Do) pour créer de la tension et de l'orientation. On y revient au niveau 2 : ces deux demi-tons sont le moteur de toute la musique tonale.
 
-## 1.6 Le tempérament égal : le compromis moderne
+### 1.6 Le tempérament égal : le compromis moderne
 
 Problème : si on accorde un piano avec des quintes « pures », ça sonne parfait dans une tonalité et faux dans les autres (à cause du comma).
 
@@ -199,7 +199,7 @@ Solution adoptée progressivement à partir du XVIIIe siècle : le **tempéramen
 
 **Conséquence pratique énorme** : sur un clavier, tout est une question de **nombre de touches, noires comprises**. Un motif qui sonne bien à partir de Do sonnera exactement aussi bien à partir de n'importe quelle autre note. C'est pour cela que tout peut s'apprendre en **formules de demi-tons**.
 
-## 1.7 Le clavier : la carte du territoire
+### 1.7 Le clavier : la carte du territoire
 
 ```
      C#  D#      F#  G#  A#         ← touches noires (5)
@@ -216,7 +216,7 @@ Solution adoptée progressivement à partir du XVIIIe siècle : le **tempéramen
 
 **Dans un piano roll** (la grille d'un DAW, un logiciel de musique, sur laquelle on dessine les notes), chaque ligne horizontale est un demi-ton. Compter des demi-tons = compter des lignes.
 
-### 1.7.1 Pourquoi deux noms pour la même touche ?
+#### 1.7.1 Pourquoi deux noms pour la même touche ?
 
 Deux notes qui sonnent pareil mais s'écrivent différemment sont dites **enharmoniques** (*enharmonic*). Sur un clavier accordé en tempérament égal (voir 1.6), Do# et Ré♭ sont strictement la même note : le choix du nom ne change rien au son. Il change ce que le nom **dit** de la note. Le « contexte » désigne la **tonalité** dans laquelle on joue et le **rôle** de la note dans cette tonalité. Trois raisons guident le choix :
 
@@ -226,7 +226,7 @@ Deux notes qui sonnent pareil mais s'écrivent différemment sont dites **enharm
 
 L'intérêt, au fond, est celui d'une **orthographe** : deux mots qui se prononcent pareil (« saut » et « sceau ») s'écrivent différemment pour montrer leur sens. Ici, le nom d'une note montre sa fonction dans la tonalité, ce qui rend les partitions et les noms d'accords lisibles d'un coup d'œil. La différence n'a pas d'effet audible : la règle pratique est de suivre la tonalité (en Ré majeur, on parle de Fa# ; en La♭ majeur, de Ré♭).
 
-### 1.7.2 Les noms des notes : deux systèmes
+#### 1.7.2 Les noms des notes : deux systèmes
 
 | Latin (France, Italie…) | Do | Ré | Mi | Fa | Sol | La | Si |
 |---|---|---|---|---|---|---|---|
@@ -234,7 +234,7 @@ L'intérêt, au fond, est celui d'une **orthographe** : deux mots qui se prononc
 
 > **L'histoire en deux lignes.** Les lettres viennent de l'Antiquité et du Moyen Âge (A = la note la plus grave du système d'alors, d'où le décalage A = La). Les syllabes viennent d'un moine, **Guido d'Arezzo** (vers l'an 1000), qui utilisa l'*Hymne à saint Jean-Baptiste* (« *Ut queant laxis…* ») : chaque vers commence une note plus haut. *Ut* est devenu *Do* plus tard (plus facile à chanter), et *Si* vient des initiales de *Sancte Iohannes*. Les Allemands, eux, utilisent H pour Si.
 
-## 1.8 Ce qu'il faut retenir du niveau 1
+### 1.8 Ce qu'il faut retenir du niveau 1
 
 - Une note = une fréquence. L'octave = fréquence × 2 = « même note ».
 - Rapports simples = consonance (doux) ; rapports complexes = dissonance (tension). La dissonance est de l'énergie, pas une erreur.
@@ -244,9 +244,9 @@ L'intérêt, au fond, est celui d'une **orthographe** : deux mots qui se prononc
 
 ---
 
-# NIVEAU 2 — La gravité : tonalité et gamme
+## NIVEAU 2 — La gravité : tonalité et gamme
 
-## 2.1 L'idée centrale : une note devient la « maison »
+### 2.1 L'idée centrale : une note devient la « maison »
 
 Dans une petite mélodie interrompue au milieu, on ressent un manque, une envie de « terminer ». Le cerveau a choisi tout seul une note de référence vers laquelle tout semble retomber. C'est comme la **gravité** : certaines notes sont au sol, d'autres sont en l'air et veulent redescendre.
 
@@ -254,16 +254,16 @@ Cette note-maison s'appelle la **tonique** (*tonic*, *root*, *home*). Le systèm
 
 Le même groupe de 7 notes peut avoir des maisons différentes (on le verra avec le mineur et les modes). **La tonalité, ce n'est pas un ensemble de notes, c'est une hiérarchie.**
 
-## 2.2 La gamme majeure : la forme
+### 2.2 La gamme majeure : la forme
 
-La **gamme majeure** (*major scale*) suit toujours le même motif d'écarts.
+Pour jouer une **gamme majeure** (*major scale*), on part de la maison et on monte de note en note jusqu'à la retrouver une octave plus haut. Entre chaque note et la suivante, il y a un écart, petit ou grand. La suite de ces 7 écarts est toujours la même, quelle que soit la note de départ : c'est elle qui fait qu'une gamme est majeure.
 
 Ces écarts se notent avec deux symboles (voir 1.7) :
 
 - **T** = un **ton** = 2 demi-tons : on avance de deux touches en comptant les noires, donc on en saute une. Exemples : Do → (Do#) → Ré, ou Mi → (Fa) → Fa#. En anglais **W**, pour *whole step*.
 - **½** = un **demi-ton** : on va à la touche immédiatement voisine, noire ou blanche, sans en sauter. Exemples : Do → Do#, ou Mi → Fa. En anglais **H**, pour *half step*.
 
-Voici le motif :
+Voici la suite des 7 écarts de la gamme majeure, dans l'ordre :
 
 ```
   Ton   Ton   ½   Ton   Ton   Ton   ½
@@ -293,7 +293,7 @@ La gamme majeure depuis n'importe quelle note = **0, 2, 4, 5, 7, 9, 11** demi-to
 
 **Exemple en La majeur** : en partant de La et en appliquant T T ½ T T T ½, on obtient La, Si, Do#, Ré, Mi, Fa#, Sol#, La. [▶](#melodie=La3,Si,Do#,Ré,Mi,Fa#,Sol#,La) Trois touches noires apparaissent parce que la *forme* doit être respectée.
 
-### 2.2.1 D'où vient cette suite d'écarts ?
+#### 2.2.1 D'où vient cette suite d'écarts ?
 
 La gamme de **Do majeur** se compose des sept notes naturelles (sans dièse ni bémol) : **Do, Ré, Mi, Fa, Sol, La, Si**, puis Do à l'octave. Sur un clavier, ce sont les touches blanches. [▶](#melodie=Do,Ré,Mi,Fa,Sol,La,Si,Do5)
 
@@ -312,11 +312,62 @@ Il suffit de regarder ce qu'il y a entre elles :
 
 De gauche à droite, on lit T T ½ T T T ½. Pour obtenir une gamme majeure depuis une autre note, on reproduit ces mêmes écarts.
 
-> **Pour les curieux : pourquoi ces sept notes-là ?** Parce qu'elles se suivent dans la chaîne de quintes (section 1.5) : Fa, Do, Sol, Ré, La, Mi, Si. Rangées de la plus grave à la plus aiguë dans une même octave, elles donnent Do, Ré, Mi, Fa, Sol, La, Si.
-
 > **Et si on part d'une autre touche blanche ?** Les notes sont les mêmes, mais la « maison » change, et la couleur aussi : en partant de La, on obtient la gamme mineure (voir niveau 4).
 
-## 2.3 Le rôle de chaque note : pourquoi certaines « tirent »
+#### 2.2.2 Construire une gamme : l'algorithme
+
+Reproduire les écarts donne les bonnes touches, mais n'explique pas pourquoi ces sept notes-là vont ensemble. La réponse est dans la chaîne de quintes (section 1.5) : **la gamme majeure, la mineure naturelle et les autres modes sont faits de 7 notes qui se suivent dans cette chaîne**. On peut donc les construire comme on suit une recette.
+
+**Données de départ** : la maison (la tonique) et le **mode**, c'est-à-dire la couleur voulue (majeur, mineur…). Le mode donne **p**, la position de la maison dans la chaîne de 7 notes :
+
+| Mode | p |
+|---|---|
+| Lydien | 1 |
+| **Majeur** (ionien) | **2** |
+| Mixolydien | 3 |
+| Dorien | 4 |
+| **Mineur naturel** (éolien) | **5** |
+| Phrygien | 6 |
+| Locrien | 7 |
+
+Seuls le majeur et le mineur servent ici ; les autres modes sont présentés au niveau 4 (section 4.2).
+
+**L'algorithme :**
+
+1. **Choisir** la maison et le mode, et lire p dans le tableau.
+2. **Descendre de (p − 1) quintes** à partir de la maison. La note atteinte est le début de la chaîne. Descendre d'une quinte, c'est aller 7 demi-tons plus bas. Exemple : une quinte sous La, il y a Ré (et La est bien la quinte de Ré).
+3. **Monter de 6 quintes** à partir de ce début, pour obtenir la chaîne de 7 notes.
+4. **Ranger** les 7 notes dans une seule octave, de la plus grave à la plus aiguë, en commençant par la maison.
+5. **Vérifier** : chaque lettre de A à G apparaît une seule fois (section 1.7.1), et les écarts suivent la formule du mode.
+
+**Deux exemples, étape par étape :**
+
+| Étape | Do majeur | La mineur naturel |
+|---|---|---|
+| 1. Choisir | maison = Do, **p = 2** | maison = La, **p = 5** |
+| 2. Descendre de (p − 1) quintes | 1 quinte : Do → **Fa** | 4 quintes : La → Ré → Sol → Do → **Fa** |
+| 3. Monter de 6 quintes | Fa, **Do**, Sol, Ré, La, Mi, Si | Fa, Do, Sol, Ré, **La**, Mi, Si |
+| 4. Ranger depuis la maison | **Do**, Ré, Mi, Fa, Sol, La, Si [▶](#melodie=Do,Ré,Mi,Fa,Sol,La,Si,Do5) | **La**, Si, Do, Ré, Mi, Fa, Sol [▶](#melodie=La3,Si,Do,Ré,Mi,Fa,Sol,La) |
+| 5. Vérifier les lettres | C D E F G A B : 7 lettres différentes | A B C D E F G : 7 lettres différentes |
+| 5. Vérifier les écarts | T T ½ T T T ½ | T ½ T T ½ T T |
+
+(Le dernier écart est celui qui ramène à la maison, une octave plus haut.)
+
+**Ce que montrent ces exemples** : les deux gammes sortent de la **même chaîne**. Seule change la place de la maison :
+
+```
+   Position p :   1     2     3      4     5     6     7
+   Chaîne     :   Fa ── Do ── Sol ── Ré ── La ── Mi ── Si
+                        ↑                  ↑
+                     maison             maison
+                  de Do majeur       de La mineur
+```
+
+Mêmes notes, autre maison, donc autre couleur : c'est l'idée de la section 2.1, reprise au niveau 4.
+
+**À essayer : La majeur.** La maison est La et p = 2. On descend d'une quinte (La → Ré), puis on monte de 6 : Ré, La, Mi, Si, Fa#, Do#, Sol#. Une fois rangées depuis La : La, Si, Do#, Ré, Mi, Fa#, Sol#. [▶](#melodie=La3,Si,Do#,Ré,Mi,Fa#,Sol#,La) Les trois dièses apparaissent tout seuls, et on retrouve la gamme de la section 2.2.
+
+### 2.3 Le rôle de chaque note : pourquoi certaines « tirent »
 
 Voici le vrai secret. Dans la gamme majeure, il y a **deux demi-tons** : entre 3-4 et entre 7-1. Une note à **un demi-ton** d'une note stable est comme un aimant à 1 mm d'une plaque de métal : elle est *attirée*.
 
@@ -342,7 +393,7 @@ Le 7e degré s'appelle la **sensible** (*leading tone*) parce qu'il « sent » l
 
 **Les deux aimantées ensemble (Fa et Si)** forment le **triton** (*tritone*), l'intervalle le plus instable : 6 demi-tons, exactement la moitié de l'octave. Quand ils résolvent ensemble (Si→Do et Fa→Mi), c'est le « clic » de fin le plus fort de la musique tonale. [▶ Fa+Si → Mi+Do](#accords=Fa4+Si4,Mi4+Do5) On le retrouve dans l'accord de dominante (niveau 3.5).
 
-## 2.4 Les intervalles comme émotions
+### 2.4 Les intervalles comme émotions
 
 Un **intervalle** (*interval*) est la distance entre deux notes. Chaque distance a une « saveur » liée à son rapport de fréquences. Voici les 12, avec un repère auditif (les premières notes d'airs connus) :
 
@@ -416,24 +467,24 @@ Les deux courbes sont superposées ; chaque point marque le début d'une vibrati
 
 > **Majeur / mineur, juste, augmenté, diminué** : ce sont juste des tailles. « Mineur » = la version un demi-ton plus petite, « majeur » = la plus grande. « Juste » (*perfect*) s'applique aux intervalles ultra-consonants (quarte, quinte, octave) qui n'ont qu'une version naturelle.
 
-## 2.5 Pourquoi un clavier noir et blanc, et pas 12 touches identiques ?
+### 2.5 Pourquoi un clavier noir et blanc, et pas 12 touches identiques ?
 
 L'octave compte 12 demi-tons, mais la musique occidentale se pense en gammes de 7 notes, et le clavier le montre avec ses touches blanches et noires. On pourrait imaginer plus simple : 12 touches identiques par octave, toutes à égalité. Pourquoi ce n'est pas le cas ?
 
-### 2.5.1 Pourquoi une gamme de 7 notes, et pas les 12 à égalité ?
+#### 2.5.1 Pourquoi une gamme de 7 notes, et pas les 12 à égalité ?
 
 Utiliser les 12 notes à égalité est possible : c'est la **musique dodécaphonique** d'Arnold Schoenberg (années 1920), où aucune note ne domine. Mais sans hiérarchie, il n'y a plus de maison (section 2.1) : on perd la tension et le retour, ce qui rend cette musique difficile pour beaucoup d'auditeurs.
 
 Choisir 7 notes, c'est justement ce qui crée la gravité. Et 7 est le bon nombre : avec les 7 premières quintes, on obtient seulement deux demi-tons, bien séparés, qui créent les notes aimantées (section 2.3). Une 8e quinte ajouterait Fa#, collé au Fa : trois demi-tons d'affilée (Mi-Fa-Fa#-Sol), et la gamme perdrait sa forme claire.
 
-### 2.5.2 Pourquoi le clavier est noir et blanc
+#### 2.5.2 Pourquoi le clavier est noir et blanc
 
 1. **L'histoire.** Au Moyen Âge, la musique utilisait la gamme de 7 notes, et les premiers claviers d'orgue ne comptaient presque que ces touches (les futures blanches). Les autres notes ont été ajoutées peu à peu, comme des altérations (le Si♭ d'abord), intercalées en touches plus courtes, d'une autre couleur. Les noms en gardent la trace : 7 lettres, plus des # et des ♭.
 2. **Le toucher.** Les touches noires sont surélevées : on les sent sous les doigts, et les groupes de 2 et de 3 indiquent où l'on est sans regarder (le Do est juste à gauche du groupe de 2). Un pianiste ne regarde presque jamais ses mains.
 3. **La largeur de la main.** Avec 12 touches de la largeur d'une touche blanche, une octave occuperait 12 largeurs au lieu de 7 : on ne l'atteindrait plus d'une seule main.
 4. **L'habitude.** Partitions, méthodes et professeurs sont faits pour ce clavier depuis plus de 300 ans. Comme pour le clavier AZERTY, on en connaît d'autres, mais on garde celui que tout le monde sait utiliser.
 
-### 2.5.3 Les instruments « tout égal » existent
+#### 2.5.3 Les instruments « tout égal » existent
 
 Des **touches de couleurs différentes** suffiraient pour se repérer visuellement, et cela a été essayé. Il reste à résoudre le toucher et la largeur de la main (points 2 et 3 ci-dessus).
 
@@ -445,19 +496,20 @@ Des **touches de couleurs différentes** suffiraient pour se repérer visuelleme
 
 Leur avantage : une gamme ou un accord garde la même forme dans toutes les tonalités. Leur inconvénient : moins de repères au toucher, et presque toutes les méthodes sont écrites pour le clavier classique.
 
-## 2.6 Ce qu'il faut retenir du niveau 2
+### 2.6 Ce qu'il faut retenir du niveau 2
 
 - Une tonalité = une maison (tonique) + une hiérarchie de notes autour.
 - Gamme majeure = **T T ½ T T T ½** = **0 2 4 5 7 9 11** demi-tons.
+- Gamme majeure ou mineure naturelle = 7 notes qui se suivent dans la chaîne de quintes. Le mode fixe la position p de la maison dans cette chaîne (majeur : 2, mineur naturel : 5) : on descend de (p − 1) quintes, on monte de 6, on range depuis la maison.
 - Maison, pilier, humeur (1, 5, 3) sont stables. Les aimantées (4, 7) sont attirées par un demi-ton. Les flottantes (2, 6) flottent.
 - Le 7 veut monter vers le 1 : c'est le moteur de la musique tonale.
 - 12 cases par octave pour avoir une quinte juste ; 7 notes par gamme pour avoir une maison. Le clavier noir et blanc rend ces 7 notes visibles et repérables au toucher.
 
 ---
 
-# NIVEAU 3 — Les accords : la gravité en bloc
+## NIVEAU 3 — Les accords : jouer plusieurs notes ensemble
 
-## 3.1 Un accord = plusieurs notes qui se renforcent
+### 3.1 Un accord = plusieurs notes qui se renforcent
 
 Rappel : quand on joue un Do seul, le Sol et le Mi sonnent déjà, discrètement, dans ses premières harmoniques : le Sol dès la 3e, le Mi à la 5e. Une note contient bien plus d'harmoniques que celles-là, mais ce sont les premières notes nouvelles qui apparaissent. Jouer Do, Mi et Sol ensemble, c'est **amplifier ce que la nature suggère**. Un accord est une zone de stabilité (ou d'instabilité) construite volontairement.
 
@@ -473,7 +525,7 @@ L'accord de base (*triad*, triade) se construit en **prenant une note sur deux**
 
 « Une note sur deux » = empiler des **tierces**. C'est la seule règle de construction des accords classiques et jazz. On verra au niveau 7 qu'on peut continuer l'empilement (7e, 9e, 11e, 13e…).
 
-### 3.1.1 Pourquoi l'accord de trois notes est le plus utilisé
+#### 3.1.1 Pourquoi l'accord de trois notes est le plus utilisé
 
 La triade est l'accord le plus courant en pop, rock, folk, chanson et musique classique. Le jazz fait exception : il utilise surtout des accords de quatre notes (niveau 7). Quatre raisons expliquent ce succès :
 
@@ -490,7 +542,7 @@ La triade est l'accord le plus courant en pop, rock, folk, chanson et musique cl
 
 4. **Il est facile à jouer.** Trois doigts au piano (pouce, majeur, auriculaire), et les accords de base à la guitare. Même un débutant peut accompagner une chanson avec trois ou quatre triades.
 
-## 3.2 Majeur vs mineur : une seule note change tout
+### 3.2 Majeur vs mineur : une seule note change tout
 
 Une triade a trois notes : la **base**, la **tierce** et la **quinte**. Entre elles, il y a deux « étages », et chaque étage est une tierce : soit **petite** (3 demi-tons), soit **grande** (4 demi-tons). Selon l'ordre des étages, on obtient quatre types d'accords.
 
@@ -518,7 +570,7 @@ Tous les exemples ci-dessous partent de Do, pour pouvoir les comparer sur le mê
 
 **Pourquoi le majeur sonne lumineux et le mineur plus sombre ?** Le Mi et le Sol sonnent déjà dans les premières harmoniques d'un Do (section 1.4) : l'accord majeur renforce ce que le Do contient déjà, il sonne « évident ». Le Mi♭ ne fait pas partie des premières harmoniques de Do : l'accord mineur est moins simple pour l'oreille, et on le perçoit comme plus sombre.
 
-> « Majeur = joyeux, mineur = triste » est un raccourci culturel utile mais simpliste. Disons plutôt : majeur = **ouvert, affirmé** ; mineur = **intérieur, introspectif**. Beaucoup de musique dansante est en mineur, et beaucoup de chansons tristes sont en majeur.
+> « Majeur = joyeux, mineur = triste » est un raccourci culturel utile mais simpliste. Disons plutôt : majeur = **ouvert, affirmé** ; mineur = **intérieur, introspectif**. Beaucoup de musique dansante est en mineur (*Billie Jean* de Michael Jackson, en Fa# mineur), et beaucoup de chansons tristes sont en majeur (*Tears in Heaven* d'Eric Clapton, en La majeur).
 
 **Sur un clavier** : trois doigts posés sur « une touche blanche sur deux » (pouce, majeur, auriculaire), n'importe où sur les touches blanches, donnent toujours un accord de la gamme de Do. Le clavier fait la théorie à la place du musicien.
 
@@ -536,11 +588,9 @@ Il n'y a que sept positions possibles, une par touche blanche de départ. Les vo
 
 **Pourquoi ça marche à tous les coups.** Chaque étage enjambe deux marches de la gamme. S'il contient l'un des deux demi-tons de la gamme (Mi-Fa ou Si-Do, les touches collées), il vaut 3 demi-tons ; sinon, il en vaut 4. Les étages ne peuvent donc valoir que 3 ou 4 : on retombe toujours sur un des types du tableau précédent, et comme on ne touche que des blanches, toutes les notes sont dans la gamme de Do. Ces sept accords sont exactement ceux de la section 3.4 : trois majeurs, trois mineurs, un diminué.
 
-**Dans un piano roll** : accord majeur = cases 0, 4, 7 ; mineur = 0, 3, 7. Le bloc entier se déplace verticalement : il suffit de vérifier que les notes restent dans la gamme.
+### 3.3 Le power chord : l'accord à deux notes du rock
 
-## 3.3 Le power chord : l'accord à deux notes du rock
-
-### 3.3.1 Ce que c'est
+#### 3.3.1 Ce que c'est
 
 Un **power chord** (« accord de puissance ») est un accord réduit à **deux notes** : une note de base et sa **quinte** (7 demi-tons au-dessus). Par exemple **Do + Sol**. On y ajoute souvent la note de base une octave plus haut, ce qui ne change pas sa nature : Do + Sol + Do aigu.
 
@@ -559,13 +609,13 @@ Il se note avec un **5** : **C5** (power chord de Do), **A5** (de La), **E5** (d
 
 C'est le son des guitares saturées du rock, du punk et du metal : *You Really Got Me* (The Kinks), *Smells Like Teen Spirit* (Nirvana), presque tout AC/DC.
 
-### 3.3.2 Ni majeur, ni mineur
+#### 3.3.2 Ni majeur, ni mineur
 
 Comme on vient de le voir, un accord normal a trois notes : base, tierce, quinte. C'est la **tierce** qui le rend majeur (Do-**Mi**-Sol) ou mineur (Do-**Mi♭**-Sol).
 
 Le power chord **n'a pas de tierce**. Il n'est donc ni joyeux ni triste : il est neutre, massif. Avantage pratique : il va aussi bien dans un morceau majeur que mineur, et on peut le déplacer partout sans se soucier de la gamme.
 
-### 3.3.3 Pourquoi il sonne si bien avec de la distorsion
+#### 3.3.3 Pourquoi il sonne si bien avec de la distorsion
 
 Il faut trois idées, toutes vues au niveau 1.
 
@@ -579,21 +629,53 @@ Il suffit alors de comparer les harmoniques qui se rencontrent dans chaque cas, 
 
 | Notes jouées | Harmoniques qui se rencontrent | Écart | Résultat avec distorsion |
 |---|---|---|---|
-| **Do + Sol** (quinte) | 3e harmonique de Do = 392,4 Hz ; 2e harmonique de Sol = 392,0 Hz | 0,4 Hz, quasi identiques | un battement toutes les 2,5 secondes, inaudible : les deux sons **fusionnent** en un bloc massif |
-| **Do + Mi** (tierce majeure) | 5e harmonique de Do = 654 Hz ; 4e harmonique de Mi = 659 Hz | 5 Hz | 5 battements par seconde : le son **grésille**, devient de la bouillie |
+| **Do + Sol** (quinte) | 3e harmonique de Do = 392,4 Hz ; 2e harmonique de Sol = 392,0 Hz | 0,4 Hz, quasi identiques | un battement toutes les 2,5 secondes, inaudible : les deux sons **fusionnent** en un bloc massif [▶](#disto=Do3+Sol3@3) |
+| **Do + Mi** (tierce majeure) | 5e harmonique de Do = 654 Hz ; 4e harmonique de Mi = 659 Hz | 5 Hz | 5 battements par seconde : le son **grésille**, devient de la bouillie [▶](#disto=Do3+Mi3@3) |
 
 Pourquoi un tel écart ? Avec le tempérament égal (section 1.6), la quinte du clavier est presque parfaite (1,498 au lieu de 1,5), alors que la tierce est nettement fausse (1,260 au lieu de 1,25). Sans distorsion, on ne l'entend presque pas ; avec distorsion, ce petit défaut est amplifié.
 
 > **En résumé** : le power chord garde seulement l'intervalle le plus « propre » après l'octave. La distorsion grossit tout, y compris les défauts : avec une quinte, il n'y a presque rien à grossir.
 
-### 3.3.4 À essayer
+#### 3.3.4 À essayer
 
 1. Dans un DAW, choisir un son de **guitare saturée** (ou ajouter un effet de distorsion sur un synthé).
 2. Jouer **Do + Sol** : le son est massif et net. [▶ avec distorsion](#disto=Do3+Sol3)
 3. Jouer **Do + Mi + Sol** (l'accord complet) : le son devient brouillon. [▶ avec distorsion](#disto=Do3+Mi3+Sol3)
 4. Revenir à **Do + Sol** et le déplacer : **La + Mi**, puis **Fa + Do**, puis **Sol + Ré** (toujours 7 demi-tons d'écart). On obtient une suite d'accords rock (A5, F5, G5) sans jamais se demander si c'est majeur ou mineur. [▶ A5 F5 G5](#disto=A5,F5,G5)
 
-## 3.4 Les 7 accords d'une tonalité
+### 3.4 Les 7 accords d'une tonalité
+
+**Rappel : une gamme** (*scale*) est une sélection de notes, rangées de la plus grave à la plus aiguë, en partant de la maison (la tonique). La gamme majeure garde 7 notes sur les 12 de l'octave, séparées par les écarts T T ½ T T T ½ (section 2.2).
+
+**Exemple : la gamme de Do majeur**, ce sont toutes les touches blanches, de Do à Do. [▶ écouter la gamme](#melodie=Do,Ré,Mi,Fa,Sol,La,Si,Do5)
+
+```
+┌─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┐
+│     │█████│     │█████│     │     │█████│     │█████│     │█████│     │     │
+│  Do │ Do# │  Ré │ Ré# │  Mi │  Fa │ Fa# │ Sol │ Sol#│  La │ La# │  Si │  Do │
+└─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┘
+   1           2           3     4           5           6           7     1     ← degrés de la gamme
+```
+
+Les touches noires (█) ne font pas partie de cette gamme. Le numéro d'une note s'appelle son **degré** ; en chiffres romains (I, ii, iii…), il désigne l'accord construit sur cette note.
+
+**Les 7 accords de Do majeur** : on part de chaque note de la gamme et on prend une touche blanche sur deux (section 3.1). Chaque ligne ci-dessous est un accord, et les ● montrent les trois touches à jouer. [▶ écouter les 7 accords](#accords=Do4+Mi4+Sol4,Ré4+Fa4+La4,Mi4+Sol4+Si4,Fa4+La4+Do5,Sol4+Si4+Ré5,La4+Do5+Mi5,Si4+Ré5+Fa5@0.8)
+
+```
+            ┌─────█─────█─────┬─────█─────█─────█─────┬─────█─────█─────┬─────┐
+            │     █     █     │     █     █     █     │     █     █     │     │
+            │  Do │  Ré │  Mi │  Fa │ Sol │  La │  Si │  Do │  Ré │  Mi │  Fa │
+            └─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┘
+  I    C       ●           ●           ●                                         majeur
+  ii   Dm            ●           ●           ●                                   mineur
+  iii  Em                  ●           ●           ●                             mineur
+  IV   F                         ●           ●           ●                       majeur
+  V    G                               ●           ●           ●                 majeur
+  vi   Am                                    ●           ●           ●           mineur
+  vii° B°                                          ●           ●           ●     diminué
+```
+
+La forme est toujours la même (une touche blanche sur deux), mais le type change, car les touches noires sautées ne sont pas réparties régulièrement : Do → Mi fait 4 demi-tons (majeur), Ré → Fa seulement 3 (mineur).
 
 Si on construit un accord sur **chaque** note de la gamme majeure, en restant dans la gamme, on obtient toujours la même suite de types :
 
@@ -609,7 +691,7 @@ C'est le **système de chiffrage romain** (*Roman numeral analysis*, ou *Nashvil
 
 > **Règle de survie** : dans une tonalité majeure, les trois accords **majeurs** (I, IV, V) sont les piliers ; les trois **mineurs** (ii, iii, vi) sont leurs « cousins mélancoliques » ; le vii° est rarement utilisé seul (on l'entend plutôt comme un V incomplet).
 
-## 3.5 Les fonctions : pourquoi les accords veulent aller quelque part
+### 3.5 Les fonctions : pourquoi les accords veulent aller quelque part
 
 Chaque accord contient des notes de la gamme, donc il hérite de leurs rôles (maison, humeur et pilier stables ; aimantées instables). Un accord qui contient la tonique est « à la maison » ; un accord qui contient les deux aimantées (4 et 7) est sous tension maximale.
 
@@ -660,7 +742,7 @@ Ces enchaînements de fin s'appellent des **cadences** (*cadences*) :
 | Demi-cadence (*half cadence*) | … → V | virgule, question en suspens [▶](#accords=C,Am,F,G) |
 | Rompue (*deceptive*) | V → vi | on croit rentrer, mais non : surprise émotionnelle [▶](#accords=C,F,G,Am) |
 
-## 3.6 Les progressions : enchaîner les accords
+### 3.6 Les progressions : enchaîner les accords
 
 Pourquoi certains enchaînements coulent-ils tout seuls ? Deux raisons :
 
@@ -674,7 +756,7 @@ Pourquoi certains enchaînements coulent-ils tout seuls ? Deux raisons :
    G  (V)  :      Ré  Sol Si     ← 1 note commune avec C : plus de mouvement
 ```
 
-### 3.6.1 La carte des chemins naturels en tonalité majeure
+#### 3.6.1 La carte des chemins naturels en tonalité majeure
 
 ```mermaid
 flowchart LR
@@ -703,7 +785,7 @@ flowchart LR
 
 Depuis **I**, on peut aller n'importe où. Ensuite, la musique tend à couler **de gauche à droite** vers V, puis à rentrer en I. Ce n'est pas une règle, c'est la pente naturelle du terrain. Aller contre la pente (V → IV par exemple, très courant en rock) crée un effet volontairement « décontracté ».
 
-### 3.6.2 Les progressions incontournables
+#### 3.6.2 Les progressions incontournables
 
 | Progression | En Do | En La | Où on l'entend | Pourquoi elle marche |
 |---|---|---|---|---|
@@ -719,11 +801,39 @@ Depuis **I**, on peut aller n'importe où. Ensuite, la musique tend à couler **
 
 > **Un seul secret derrière tout ça** : les progressions populaires sont des chemins qui (1) alternent tension et détente et (2) déplacent le moins de notes possible entre deux accords. Les autodidactes y arrivent à l'oreille parce que leurs doigts cherchent naturellement le chemin le plus court sur le clavier ou le manche.
 
-## 3.7 Le « voice leading » : jouer les accords intelligemment
+### 3.7 Le « voice leading » : jouer les accords intelligemment
 
 En jouant C → F → G en position fondamentale (toujours la tonique en bas), la main saute partout et l'enchaînement sonne haché. Les pianistes gardent la main presque immobile en **réordonnant les notes**.
 
-Réordonner les notes d'un accord = un **renversement** (*inversion*). Faire bouger chaque note le moins possible = la **conduite des voix** (*voice leading*).
+#### 3.7.1 Le renversement : même accord, autre note en bas
+
+Un accord de Do majeur, ce sont les notes Do, Mi et Sol. Mais rien n'oblige à mettre le Do en bas. Un **renversement** (*inversion*), c'est le même accord avec **une autre note que la fondamentale comme note la plus grave**.
+
+Pour passer d'une position à la suivante, on prend la note du bas et on la rejoue une octave plus haut :
+
+```
+                        ┌─────█─────█─────┬─────█─────█─────█─────┬─────█─────█─────┐
+                        │     █     █     │     █     █     █     │     █     █     │
+                        │  Do │  Ré │  Mi │  Fa │ Sol │  La │  Si │  Do │  Ré │  Mi │
+                        └─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┘
+Position fondamentale      ●           ●           ●
+1er renversement                       ●           ●                 ●
+2e renversement                                    ●                 ●           ●
+```
+
+| Position | Notes, du grave à l'aigu | Note la plus grave | Notation | Écouter |
+|---|---|---|---|---|
+| **Position fondamentale** (*root position*) | Do-Mi-Sol | Do, la base | **C** | [▶](#accords=Do4+Mi4+Sol4@1.8) |
+| **1er renversement** (*1st inversion*) | Mi-Sol-Do | Mi, la tierce | **C/E** | [▶](#accords=Mi4+Sol4+Do5@1.8) |
+| **2e renversement** (*2nd inversion*) | Sol-Do-Mi | Sol, la quinte | **C/G** | [▶](#accords=Sol4+Do5+Mi5@1.8) |
+
+**C/E** se lit « C sur E » : l'accord de Do, avec Mi à la basse. Si on déplace encore la note du bas (Sol), on retrouve Do-Mi-Sol, une octave plus haut : une triade n'a donc que deux renversements.
+
+Ce qui ne change pas : les trois notes, donc le nom de l'accord et son humeur. Ce qui change : la note du bas, donc la couleur et la stabilité. La position fondamentale est la plus posée ; les renversements sonnent plus légers, un peu en suspension.
+
+#### 3.7.2 La conduite des voix : bouger le moins possible
+
+À quoi servent les renversements ? À choisir, pour chaque accord, la position la plus proche de l'accord précédent. Faire bouger chaque note le moins possible s'appelle la **conduite des voix** (*voice leading*). Exemple avec C → F → G → C :
 
 ```
                  C         F          G           C
@@ -736,13 +846,11 @@ Réordonner les notes d'un accord = un **renversement** (*inversion*). Faire bou
 
 Comparer : [▶ la main saute (position fondamentale)](#accords=Do3+Do4+Mi4+Sol4,Fa2+Fa3+La3+Do4,Sol2+Sol3+Si3+Ré4,Do3+Do4+Mi4+Sol4) [▶ la main bouge à peine (renversements)](#accords=Do3+Do4+Mi4+Sol4,Fa2+Do4+Fa4+La4,Sol2+Ré4+Sol4+Si4,Do3+Mi4+Sol4+Do5)
 
-- **Position fondamentale** (*root position*) : Do-Mi-Sol
-- **1er renversement** (*1st inversion*) : Mi-Sol-Do, noté **C/E** (« C sur E » : la note après le / est la basse)
-- **2e renversement** (*2nd inversion*) : Sol-Do-Mi, noté **C/G**
+À la main droite, F est joué Do-Fa-La (2e renversement), G est joué Ré-Sol-Si (2e renversement) et le dernier C est joué Mi-Sol-Do (1er renversement).
 
 **Recette pianiste débutant** : main gauche = la note fondamentale de l'accord (une seule note, grave). Main droite = l'accord, dans le renversement le plus proche du précédent. Ça sonne immédiatement « pro ».
 
-## 3.8 Ce qu'il faut retenir du niveau 3
+### 3.8 Ce qu'il faut retenir du niveau 3
 
 - Accord = une note sur deux dans la gamme. Majeur = 0 4 7, mineur = 0 3 7.
 - Power chord = note de base + quinte, sans tierce : neutre, et propre même avec beaucoup de distorsion.
@@ -753,9 +861,9 @@ Comparer : [▶ la main saute (position fondamentale)](#accords=Do3+Do4+Mi4+Sol4
 
 ---
 
-# NIVEAU 4 — Les humeurs : mineur, modes, pentatonique
+## NIVEAU 4 — Les humeurs : mineur, modes, pentatonique
 
-## 4.1 Le mineur : mêmes notes, autre maison
+### 4.1 Le mineur : mêmes notes, autre maison
 
 Avec les touches blanches (Do majeur) mais **La comme maison** : La Si Do Ré Mi Fa Sol La. Mêmes notes, ambiance complètement différente. La gravité a changé de centre : c'est la preuve que la tonalité est une **hiérarchie**, pas un stock de notes.
 
@@ -776,7 +884,7 @@ C'est la **gamme mineure naturelle** (*natural minor*, *Aeolian*). [▶](#melodi
 |---|---|---|---|---|---|---|---|
 | La mineur | **Am** | B° | C | Dm | Em | F | G |
 
-### 4.1.1 Le problème du mineur, et sa solution
+#### 4.1.1 Le problème du mineur, et sa solution
 
 En mineur naturel, le 7e degré (Sol) est à **un ton** de la tonique, pas un demi-ton. Il n'y a plus de sensible, donc plus d'aimant : le retour à la maison est mou.
 
@@ -784,7 +892,7 @@ Solution historique : on **remonte le 7e degré** d'un demi-ton (Sol → Sol#). 
 
 **Astuce pratique** : en mineur, on utilise **E (majeur) au lieu de Em** juste avant de revenir à Am. Ce simple changement donne immédiatement un côté dramatique, classique, cinématographique. [▶ avec Em](#accords=Am,Dm,Em,Am) [▶ avec E](#accords=Am,Dm,E,Am)
 
-## 4.2 Les modes : 7 couleurs avec les mêmes touches
+### 4.2 Les modes : 7 couleurs avec les mêmes touches
 
 Si La comme maison donne le mineur, pourquoi pas Ré, Mi, Fa… ? Chaque choix de maison sur les touches blanches produit une **couleur** différente. Ce sont les **modes** (*modes*).
 
@@ -804,7 +912,7 @@ Plutôt que d'apprendre 7 gammes, mieux vaut les penser comme une **échelle de 
 
 **À essayer** : garder **une seule note de basse** tenue (un bourdon, *drone*), par exemple un Ré grave, et improviser uniquement sur les touches blanches : on est en Ré dorien. [▶ Ré dorien](#melodie=~Ré2,Ré4,Mi,Fa,Sol,La,Si,Do,Ré,Do,La,Si,Ré) En changeant la basse pour Mi, on passe en Mi phrygien. [▶ Mi phrygien](#melodie=~Mi2,Mi4,Fa,Sol,La,Si,Do,Ré,Mi,Ré,Si,Do,Mi) Mêmes touches, autre monde. C'est la manière la plus rapide de « sentir » les modes, et c'est exactement ce qu'on fait en musique électronique avec une ligne de basse qui ne bouge pas.
 
-## 4.3 La pentatonique : la gamme où rien ne sonne faux
+### 4.3 La pentatonique : la gamme où rien ne sonne faux
 
 En reprenant la gamme majeure et en **retirant les deux aimantées** (le 4 et le 7) :
 
@@ -830,11 +938,11 @@ En reprenant la gamme majeure et en **retirant les deux aimantées** (le 4 et le
 
 **Le cadeau du clavier** : les 5 touches noires forment une pentatonique. [▶](#melodie=~Fa#2,Fa#4,Sol#,La#,Do#,Ré#,Fa#,Ré#,Do#,La#,Fa#) Avec un accord de Fa# ou de Ré#m tenu à la main gauche, une improvisation **uniquement sur les touches noires** ne peut pas sonner faux. C'est le meilleur exercice de première semaine.
 
-### 4.3.1 La note bleue
+#### 4.3.1 La note bleue
 
 En ajoutant à la pentatonique mineure **un seul** demi-ton chromatique, le **♭5** (Ré# en La), on obtient la **gamme blues** (*blues scale*) : **0 3 5 6 7 10**. [▶](#melodie=La3,Do,Ré,Ré#,Mi,Sol,La) Ce ♭5 est un passage, une note qu'on frôle en glissant, jamais une note sur laquelle on s'attarde. C'est le « cri » du blues.
 
-## 4.4 Ce qu'il faut retenir du niveau 4
+### 4.4 Ce qu'il faut retenir du niveau 4
 
 - Mêmes notes + autre maison = autre humeur. La mineur = Do majeur vu depuis La.
 - Mineur = 0 2 3 5 7 8 10. En mineur, jouer V majeur avant de revenir à i.
@@ -843,9 +951,9 @@ En ajoutant à la pentatonique mineure **un seul** demi-ton chromatique, le **�
 
 ---
 
-# NIVEAU 5 — Mélodie et rythme
+## NIVEAU 5 — Mélodie et rythme
 
-## 5.1 Une mélodie, c'est une ligne qui raconte une tension
+### 5.1 Une mélodie, c'est une ligne qui raconte une tension
 
 Une mélodie efficace alterne **appuis** et **déplacements**. Sur les temps forts, l'oreille veut des notes de l'accord en cours (maison, pilier, humeur : stables). Entre les appuis, on peut passer par n'importe quelle note : elle sera entendue comme un mouvement, pas comme une erreur.
 
@@ -868,7 +976,7 @@ Une mélodie efficace alterne **appuis** et **déplacements**. Sur les temps for
 
 [▶ question](#melodie=Mi,Sol,La,Sol,Mi,Ré) [▶ réponse](#melodie=Mi,Sol,La,Sol,Mi,Ré,Do)
 
-## 5.2 L'arpège : un accord étalé dans le temps
+### 5.2 L'arpège : un accord étalé dans le temps
 
 Un accord **plaqué** (*block chord*) donne toutes les notes en même temps : un bloc vertical. Un **arpège** (*arpeggio*, de l'italien *arpeggiare*, « jouer de la harpe ») les égrène une par une : le même contenu harmonique devient une ligne **mélodique et rythmique**.
 
@@ -884,7 +992,7 @@ Un accord **plaqué** (*block chord*) donne toutes les notes en même temps : un
 
 Exemples célèbres : le début de la *Sonate au clair de lune* de Beethoven ; l'introduction à la guitare de *Hallelujah* par Jeff Buckley.
 
-### 5.2.1 L'arpégiateur (*arpeggiator*)
+#### 5.2.1 L'arpégiateur (*arpeggiator*)
 
 C'est un module (sur la plupart des synthés et claviers maîtres, ou en plugin dans le DAW) qui **automatise l'arpège** :
 
@@ -900,7 +1008,7 @@ C'est un module (sur la plupart des synthés et claviers maîtres, ou en plugin 
 
 > **Pourquoi c'est un outil de composition puissant** : l'arpégiateur transforme la **théorie des accords** en **mélodie automatique**. En changeant d'accord, la mélodie suit la progression harmonique d'elle-même. Une progression I–V–vi–IV arpégiée en 1/16 donne instantanément un motif de trance ou de synthwave. [▶ I–V–vi–IV arpégée](#arpege=C,G,Am,F,C,G,Am,F)
 
-## 5.3 Le rythme : la gravité dans le temps
+### 5.3 Le rythme : la gravité dans le temps
 
 Le rythme est le même phénomène que l'harmonie, mais dans le temps : il y a des **instants stables** (les temps forts) et des **instants de tension** (entre les temps). Le corps cherche la pulsation comme l'oreille cherche la tonique.
 
@@ -915,7 +1023,7 @@ Le rythme est le même phénomène que l'harmonie, mais dans le temps : il y a d
 | Swing / shuffle | *swing* | Retarder légèrement les subdivisions paires : ça « balance » |
 | Groove | *groove* | La somme des micro-décalages et accents qui donnent envie de bouger |
 
-### 5.3.1 La grille de 16 pas (ce qu'on voit dans un séquenceur)
+#### 5.3.1 La grille de 16 pas (ce qu'on voit dans un séquenceur)
 
 Une mesure de 4/4 découpée en **16 doubles croches**. Le chiffre de chaque temps tombe sur les pas 1, 5, 9, 13.
 
@@ -931,7 +1039,7 @@ Une mesure de 4/4 découpée en **16 doubles croches**. Le chiffre de chaque tem
 
 **Pourquoi ce motif hypnotise** : le kick sur chaque temps est **stable** (comme la tonique). Le hi-hat sur les contretemps est **instable** (comme une sensible) : il tire vers le temps suivant. L'alternance stable/instable crée un mouvement perpétuel.
 
-### 5.3.2 Polyrythmie et motifs « qui tournent »
+#### 5.3.2 Polyrythmie et motifs « qui tournent »
 
 Une astuce très utilisée en techno : un motif de **3 pas** répété sur une grille de **16**. Comme 16 n'est pas divisible par 3, le motif se décale par rapport au kick à chaque répétition et ne retombe « à sa place » qu'au bout de 3 mesures. L'oreille perçoit une évolution permanente alors que rien ne change.
 
@@ -940,7 +1048,7 @@ Une astuce très utilisée en techno : un motif de **3 pas** répété sur une g
   Motif /3 : ■ · · ■ · · ■ · · ■ · · ■ · · ■ │· · ■ · · ■ · ·   ← l'accent glisse
 ```
 
-## 5.4 Ce qu'il faut retenir du niveau 5
+### 5.4 Ce qu'il faut retenir du niveau 5
 
 - Mélodie : notes de l'accord sur les temps forts, pas plutôt que sauts, question/réponse, répétition + variation.
 - Arpège = accord étalé dans le temps ; l'arpégiateur en fait un générateur de mélodies.
@@ -948,9 +1056,9 @@ Une astuce très utilisée en techno : un motif de **3 pas** répété sur une g
 
 ---
 
-# NIVEAU 6 — La carte : le cercle des quintes
+## NIVEAU 6 — La carte : le cercle des quintes
 
-## 6.1 Ce que c'est vraiment
+### 6.1 Ce que c'est vraiment
 
 La chaîne de quintes du niveau 1.5, **refermée en cercle** (12 quintes ≈ retour au départ), donne le cercle des quintes. Chaque position est une tonalité. Deux voisines sur le cercle partagent **6 notes sur 7** : elles ne diffèrent que d'une seule note.
 
@@ -981,7 +1089,7 @@ La chaîne de quintes du niveau 1.5, **refermée en cercle** (12 quintes ≈ ret
 | B♭ | 2 ♭ | B♭, E♭ |
 | E♭ | 3 ♭ | B♭, E♭, A♭ |
 
-## 6.2 À quoi ça sert concrètement
+### 6.2 À quoi ça sert concrètement
 
 1. **Trouver les accords d'une tonalité d'un coup d'œil** : il suffit de prendre la tonalité et ses deux voisines. En Do : **F – C – G** sont les accords majeurs (IV, I, V), et leurs relatifs **Dm – Am – Em** sont les mineurs (ii, vi, iii). Les 6 accords principaux d'une tonalité sont **une part de 3 cases** du cercle.
 
@@ -998,9 +1106,9 @@ La chaîne de quintes du niveau 1.5, **refermée en cercle** (12 quintes ≈ ret
 
 ---
 
-# NIVEAU 7 — Vers la complexité : couleurs avancées
+## NIVEAU 7 — Vers la complexité : couleurs avancées
 
-## 7.1 Continuer à empiler : 7e, 9e, 11e, 13e
+### 7.1 Continuer à empiler : 7e, 9e, 11e, 13e
 
 Un accord se construit en prenant une note sur deux. Pourquoi s'arrêter à trois notes ? L'empilement peut continuer :
 
@@ -1018,7 +1126,7 @@ Un accord se construit en prenant une note sur deux. Pourquoi s'arrêter à troi
 
 Une 9e, c'est le 2e degré une octave plus haut (9 = 2 + 7) ; une 11e = le 4e ; une 13e = le 6e. Un accord de 13e contient **toute la gamme**. C'est ce qu'il y a derrière le son « riche » du jazz : on ne fait pas plus que de faire entendre plus de notes de la gamme en même temps, organisées par tierces.
 
-### 7.1.1 Les 4 accords de septième essentiels
+#### 7.1.1 Les 4 accords de septième essentiels
 
 | Accord | Notation | Formule | En Do | Couleur | Où il vit |
 |---|---|---|---|---|---|
@@ -1031,7 +1139,7 @@ Une 9e, c'est le 2e degré une octave plus haut (9 = 2 + 7) ; une 11e = le 4e ; 
 
 > **Pour la musique électronique** : les accords **m7** et **m9** (0 3 7 10 14) sont le son des « *chord stabs* » de la deep house, de la techno de Detroit et de la dub techno. Un seul accord m9 joué court, avec un filtre et un delay, peut porter un morceau entier. [▶ m9](#accords=Am9,Am9,Dm9,Am9@0.5)
 
-### 7.1.2 Les accords « suspendus » et « add »
+#### 7.1.2 Les accords « suspendus » et « add »
 
 | Accord | Formule | Ce qui se passe |
 |---|---|---|
@@ -1041,7 +1149,7 @@ Une 9e, c'est le 2e degré une octave plus haut (9 = 2 + 7) ; une 11e = le 4e ; 
 
 Les accords **sus** retirent la tierce (la note de l'humeur). Ils sont donc émotionnellement **ambigus**, ce qui les rend précieux pour créer de l'attente ou un climat neutre et planant.
 
-### 7.1.3 Le jazz en une idée : les notes-guides
+#### 7.1.3 Le jazz en une idée : les notes-guides
 
 En jazz, les notes les plus importantes d'un accord de 7e ne sont ni la fondamentale ni la quinte (la basse joue souvent la première, et la quinte ne dit rien), mais la **3** (l'humeur) et la **7** (la tension). Les pianistes jouent souvent seulement ces deux notes (*shell voicings*, *guide tones*), et dans un ii–V–I elles bougent d'un demi-ton ou restent sur place :
 
@@ -1055,7 +1163,7 @@ En jazz, les notes les plus importantes d'un accord de 7e ne sont ni la fondamen
 
 Deux notes qui bougent à peine, et toute l'harmonie est là.
 
-## 7.2 L'emprunt modal : voler des accords au mineur
+### 7.2 L'emprunt modal : voler des accords au mineur
 
 Une tonalité n'est pas une prison. Il est possible, ponctuellement, d'**emprunter un accord à la tonalité parallèle** (même tonique, mode opposé). En Do majeur, on vole des accords à Do mineur : ils apportent une ombre soudaine, une nostalgie.
 
@@ -1068,7 +1176,7 @@ Une tonalité n'est pas une prison. Il est possible, ponctuellement, d'**emprunt
 | **♭VI** | **A♭** | cinématographique, grandiose | **A♭ – B♭ – C** : la « fanfare de victoire » (jeux vidéo, films) [▶](#accords=A♭,B♭,C@1.3) |
 | **♭III** | **E♭** | puissant, inattendu | rock, musique de film [▶](#accords=C,E♭,F,C) |
 
-## 7.3 Les dominantes secondaires : créer une tension vers n'importe quel accord
+### 7.3 Les dominantes secondaires : créer une tension vers n'importe quel accord
 
 Le mécanisme V → I est si puissant qu'on peut l'appliquer **à n'importe quel accord de la tonalité**, le temps d'un instant. Pour « annoncer » un accord X, on joue l'accord majeur (ou 7) situé une quinte au-dessus de X.
 
@@ -1094,11 +1202,11 @@ Le mécanisme V → I est si puissant qu'on peut l'appliquer **à n'importe quel
 
 C'est le secret de beaucoup de progressions qui sonnent « riches » sans qu'on sache pourquoi : C – **E7** – Am – F. L'accord E7 crée un frisson avant le mineur. [▶ avec Em](#accords=C,Em,Am,F) [▶ avec E7](#accords=C,E7,Am,F)
 
-## 7.4 La substitution tritonique (aperçu)
+### 7.4 La substitution tritonique (aperçu)
 
 G7 contient le triton Si–Fa. Un autre accord contient exactement le même triton : **D♭7** (Ré♭ Fa La♭ Do♭=Si). Les deux ont donc la même tension et peuvent se remplacer. Résultat : au lieu de Dm7 – G7 – C, on joue Dm7 – **D♭7** – C, et la basse descend par demi-tons (Ré → Ré♭ → Do). [▶ Dm7 G7 C](#accords=Dm7,G7,Cmaj7) [▶ Dm7 D♭7 C](#accords=Dm7,D♭7,Cmaj7) C'est un des sons signature du jazz.
 
-## 7.5 La modulation : changer de maison
+### 7.5 La modulation : changer de maison
 
 Changer de tonalité en cours de morceau = déplacer le centre de gravité. Trois techniques, de la plus douce à la plus brutale :
 
@@ -1108,9 +1216,9 @@ Changer de tonalité en cours de morceau = déplacer le centre de gravité. Troi
 
 ---
 
-# NIVEAU 8 — Pratique : produire avec tout ça
+## NIVEAU 8 — Pratique : produire avec tout ça
 
-## 8.1 Recette pour composer un morceau en 30 minutes (DAW + clavier)
+### 8.1 Recette pour composer un morceau en 30 minutes (DAW + clavier)
 
 ```mermaid
 flowchart TD
@@ -1126,7 +1234,7 @@ flowchart TD
 
 **Le *scale lock*** (ou *scale mode*, *chord mode*) est présent sur la plupart des claviers maîtres récents et des DAW : il « aimante » les touches sur les notes de la gamme choisie. Ce n'est pas de la triche, c'est exactement ce que font les musiciens expérimentés mentalement. À utiliser pour explorer, puis à désactiver pour apprendre où sont les notes.
 
-## 8.2 La théorie appliquée à la techno et à l'électronique
+### 8.2 La théorie appliquée à la techno et à l'électronique
 
 La techno utilise la théorie différemment : peu d'accords, beaucoup de **répétition**, et la tension se crée surtout par le **son** et le **rythme** plutôt que par l'harmonie.
 
@@ -1144,7 +1252,7 @@ La techno utilise la théorie différemment : peu d'accords, beaucoup de **rép�
 
 > **Le parallèle clé** : en pop, on crée la tension avec les **accords** (aller vers V). En techno, on la crée avec le **filtre**, la **densité** et le **rythme** (le *build-up*), puis on la résout avec le **retour du kick**. La logique est identique : tension → résolution. Seul l'outil change.
 
-## 8.3 Plan d'apprentissage progressif
+### 8.3 Plan d'apprentissage progressif
 
 | Semaine | Objectif | Exercices concrets |
 |---|---|---|
@@ -1162,9 +1270,9 @@ La techno utilise la théorie différemment : peu d'accords, beaucoup de **rép�
 
 ---
 
-# 9 — Antisèche (cheat sheet)
+## 9 — Antisèche (cheat sheet)
 
-## 9.1 Gammes (en demi-tons depuis la tonique = cases du piano roll)
+### 9.1 Gammes (en demi-tons depuis la tonique = cases du piano roll)
 
 | Gamme | Formule | Intervalles | Couleur |
 |---|---|---|---|
@@ -1180,7 +1288,7 @@ La techno utilise la théorie différemment : peu d'accords, beaucoup de **rép�
 | Mixolydien [▶](#melodie=~Do3,Do4,Ré,Mi,Fa,Sol,La,Si♭,Do) | 0 2 4 5 7 9 10 | — | majeur décontracté, rock |
 | Locrien [▶](#melodie=~Do3,Do4,Ré♭,Mi♭,Fa,Sol♭,La♭,Si♭,Do) | 0 1 3 5 6 8 10 | — | instable |
 
-## 9.2 Accords
+### 9.2 Accords
 
 | Accord | Notation | Formule |
 |---|---|---|
@@ -1200,7 +1308,7 @@ La techno utilise la théorie différemment : peu d'accords, beaucoup de **rép�
 | Mineur 9 | Cm9 [▶](#accords=Cm9@1.6) | 0 3 7 10 14 |
 | Majeur 9 | Cmaj9 [▶](#accords=Cmaj9@1.6) | 0 4 7 11 14 |
 
-## 9.3 Accords d'une tonalité
+### 9.3 Accords d'une tonalité
 
 | | I | ii | iii | IV | V | vi | vii° |
 |---|---|---|---|---|---|---|---|
@@ -1211,7 +1319,7 @@ La techno utilise la théorie différemment : peu d'accords, beaucoup de **rép�
 |---|---|---|---|---|---|---|---|
 | **Mineur** | min | dim | Maj | min | min (Maj en harmonique) | Maj | Maj |
 
-## 9.4 Progressions à connaître par cœur
+### 9.4 Progressions à connaître par cœur
 
 - **I – V – vi – IV** (pop universelle) [▶](#accords=C,G,Am,F)
 - **vi – IV – I – V** (pop mélancolique / épique) [▶](#accords=Am,F,C,G)
@@ -1224,7 +1332,7 @@ La techno utilise la théorie différemment : peu d'accords, beaucoup de **rép�
 
 ---
 
-# 10 — Glossaire français / anglais
+## 10 — Glossaire français / anglais
 
 | Français | English | En une phrase |
 |---|---|---|
@@ -1268,7 +1376,7 @@ La techno utilise la théorie différemment : peu d'accords, beaucoup de **rép�
 
 ---
 
-# 11 — Pour aller plus loin (sources citées dans les notes)
+## 11 — Pour aller plus loin (sources citées dans les notes)
 
 - *Learn music theory in half an hour* — survol express
 - *Jazz Theory Explained in 20 Minutes* — empilement de tierces, ii–V–I
