@@ -17,7 +17,8 @@
  * Durée : « @0.6 » à la fin change la durée de chaque accord, en secondes.
  *
  * Son : piano enregistré (docs/audio/piano, Salamander Grand Piano, CC BY 3.0), chargé au premier clic.
- * Si les fichiers ne se chargent pas (page ouverte en file://), un son de synthèse prend le relais.
+ * Page ouverte en file:// : les mêmes MP3 sont lus dans audio/piano/samples.js (créé par hooks/piano.py).
+ * Si les fichiers ne se chargent pas, un son de synthèse prend le relais.
  * Les fréquences en Hz restent en son pur, et le mode « disto » garde son son de guitare saturée.
  */
 (function () {
@@ -109,19 +110,43 @@
   var SAMPLE_PC = { C: 0, Ds: 3, Fs: 6, A: 9 };
   var samples = null, loading = null;
 
+  /* En file://, fetch() est interdit : on charge les MP3 (en base64) par une balise <script>. */
+  function loadEmbedded(base) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement("script");
+      s.src = new URL("samples.js", base).href;
+      s.onload = function () { resolve(window.PIANO_MP3); };
+      s.onerror = function () { reject(new Error("samples.js introuvable")); };
+      document.head.appendChild(s);
+    });
+  }
+
+  function fromBase64(text) {
+    var bin = atob(text), bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return bytes.buffer;
+  }
+
+  function fetchSample(name, base) {
+    return fetch(new URL(name + ".mp3", base))
+      .then(function (r) { if (!r.ok) throw new Error(name + " : " + r.status); return r.arrayBuffer(); });
+  }
+
   function loadSamples() {
     if (loading) return loading;
     loading = Promise.resolve().then(function () {
       var base = new URL("../audio/piano/", SCRIPT_SRC || window.location.href);
-      return Promise.all(SAMPLE_NAMES.map(function (name) {
-        var m = name.match(/^([A-Z]s?)(\d)$/);
-        return fetch(new URL(name + ".mp3", base))
-          .then(function (r) { if (!r.ok) throw new Error(name + " : " + r.status); return r.arrayBuffer(); })
-          .then(function (data) { return ctx.decodeAudioData(data); })
-          .then(function (buffer) { return { midi: 12 * (parseInt(m[2], 10) + 1) + SAMPLE_PC[m[1]], buffer: buffer }; });
-      }));
+      var embedded = base.protocol === "file:" ? loadEmbedded(base) : Promise.resolve(null);
+      return embedded.then(function (mp3) {
+        return Promise.all(SAMPLE_NAMES.map(function (name) {
+          var m = name.match(/^([A-Z]s?)(\d)$/);
+          return Promise.resolve(mp3 ? fromBase64(mp3[name]) : fetchSample(name, base))
+            .then(function (data) { return ctx.decodeAudioData(data); })
+            .then(function (buffer) { return { midi: 12 * (parseInt(m[2], 10) + 1) + SAMPLE_PC[m[1]], buffer: buffer }; });
+        }));
+      });
     }).then(function (list) { samples = list; }, function (err) {
-      // Par exemple si la page est ouverte en file:// : on garde le son de synthèse.
+      // On garde le son de synthèse.
       console.warn("Sons de piano indisponibles, son de synthèse utilisé :", err);
       samples = [];
     });

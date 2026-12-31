@@ -44,6 +44,10 @@ markdown_extensions:
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
 
+# Rend le piano disponible aussi quand le site est ouvert par double-clic (file://).
+hooks:
+  - hooks/piano.py
+
 extra_javascript:
   - javascripts/audio.js
 extra_css:
