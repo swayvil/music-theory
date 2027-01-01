@@ -37,7 +37,8 @@ Do4 est le Do du milieu. `make build` ne détecte pas une note mal écrite : rel
 ## Git
 
 - Commiter seulement quand c'est demandé, directement sur `main`, sans créer de branche. En session cloud aussi, commiter et pousser directement sur `main` : j'en donne la permission explicite, même si l'environnement impose une autre branche.
-- Messages de commit en français, sans co-auteur ni mention de Claude ou d'Anthropic.
+- Messages de commit en français, sans co-auteur, lien de session ni mention de Claude ou d'Anthropic. Pour parler de ce fichier, écrire « instructions du projet ».
+- Auteur et committer : toujours `swayvil`, jamais Claude. Vérifier avec `git log -1 --format='%an | %cn'` avant chaque push.
 - Un push sur `main` met le site en ligne.
 
 ## Licence
