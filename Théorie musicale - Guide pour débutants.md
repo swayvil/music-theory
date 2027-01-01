@@ -789,7 +789,7 @@ Depuis **I**, on peut aller n'importe où. Ensuite, la musique tend à couler **
 
 | Progression | En Do | En La | Où on l'entend | Pourquoi elle marche |
 |---|---|---|---|---|
-| **I – V – vi – IV** | C G Am F [▶](#accords=C,G,Am,F) | A E F#m D | *Let It Be*, *With or Without You*, *No Woman No Cry*… (cf. le sketch *4 Chord Song* d'Axis of Awesome) | Tour complet des fonctions, notes communes partout, alternance majeur/mineur |
+| **I – V – vi – IV** | C G Am F [▶](#accords=C,G,Am,F) | A E F#m D | *Let It Be*, *With or Without You*, *No Woman No Cry*… (cf. le sketch [*4 Chord Song*](https://youtu.be/5pidokakU4I) d'Axis of Awesome) | Tour complet des fonctions, notes communes partout, alternance majeur/mineur |
 | **vi – IV – I – V** | Am F C G [▶](#accords=Am,F,C,G) | F#m D A E | *Zombie* (Cranberries), d'innombrables tubes pop | La même, démarrée sur le mineur : plus mélancolique, plus « épique » |
 | **I – vi – IV – V** | C Am F G [▶](#accords=C,Am,F,G) | A F#m D E | Doo-wop des années 50 (*Stand By Me*) | Ballade classique, très ronde |
 | **ii – V – I** | Dm G C [▶](#accords=Dm,G,C) | Bm E A | La base du jazz | Trois sauts de quinte descendante : la chute gravitationnelle parfaite |
@@ -1399,7 +1399,7 @@ La techno utilise la théorie différemment : peu d'accords, beaucoup de **rép�
 - *7 super common chord progressions and why they work* — les progressions du niveau 3
 - *The Physics Of Dissonance* — battements et harmoniques du niveau 1
 - *L'origine du nom des notes de musique* — Guido d'Arezzo
-- Axis of Awesome, *4 Chord Song* — la démonstration par l'absurde de I–V–vi–IV
+- Axis of Awesome, [*4 Chord Song*](https://youtu.be/5pidokakU4I) — la démonstration par l'absurde de I–V–vi–IV
 - Ressources du clavier Arturia KeyLab MK3 (modes *chord* et *scale*)
 
 ---
