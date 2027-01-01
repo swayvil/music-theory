@@ -12,6 +12,7 @@ watch:
 theme:
   name: material
   language: fr
+  logo: images/logo.png
   features:
     - navigation.top
     - toc.follow

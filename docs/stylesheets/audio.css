@@ -62,3 +62,13 @@
 .md-nav--secondary .md-nav__link[href^="#niveau-"] {
   font-weight: 700;
 }
+
+/* Logo de l'en-tête : agrandi (1.2rem par défaut) pour que ses traits fins restent lisibles. */
+.md-header__button.md-logo {
+  margin: 0.2rem;
+  padding: 0.1rem;
+}
+.md-header__button.md-logo img {
+  width: 1.8rem;
+  height: 1.8rem;
+}
