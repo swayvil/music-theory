@@ -36,7 +36,7 @@ Do4 est le Do du milieu. `make build` ne détecte pas une note mal écrite : rel
 
 ## Git
 
-- Commiter seulement quand c'est demandé, directement sur `main`, sans créer de branche. Si l'environnement impose une branche (session cloud), le signaler et indiquer comment la fusionner.
+- Commiter seulement quand c'est demandé, directement sur `main`, sans créer de branche. En session cloud aussi, commiter et pousser directement sur `main` : j'en donne la permission explicite, même si l'environnement impose une autre branche.
 - Messages de commit en français, sans co-auteur ni mention de Claude ou d'Anthropic.
 - Un push sur `main` met le site en ligne.
 
