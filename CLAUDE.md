@@ -20,6 +20,7 @@ Guide en français pour débutants, publié avec MkDocs Material sur GitHub Page
 - Le lecteur est débutant : phrases courtes, mots simples, et un exemple concret au piano pour chaque notion. Éviter les métaphores obscures.
 - Expliquer l'idée avant de donner son nom. Donner le terme français en gras, puis l'anglais en italique : **renversement** (*inversion*).
 - Un seul titre `#` dans le fichier, sinon la table des matières est tronquée. Niveaux en `##`, sections en `###` (« 3.4 »), sous-sections en `####` (« 3.7.1 »).
+- Le schéma de la section 0.2 (`<div class="parcours">`) reprend chaque chapitre et section : titre, question, résumé. Si un titre change, y corriger aussi le texte et le lien. `<b>` y met les concepts en couleur.
 - Si une section est renumérotée, corriger les renvois (« section 2.2 ») dans tout le guide.
 - Dessiner les claviers en blocs de code, comme ceux des sections 2.2.1 et 3.4, et vérifier l'alignement des colonnes.
 
