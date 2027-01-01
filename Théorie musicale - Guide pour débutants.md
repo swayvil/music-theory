@@ -867,7 +867,22 @@ Comparer : [▶ la main saute (position fondamentale)](#accords=Do3+Do4+Mi4+Sol4
 
 Avec les touches blanches (Do majeur) mais **La comme maison** : La Si Do Ré Mi Fa Sol La. Mêmes notes, ambiance complètement différente. La gravité a changé de centre : c'est la preuve que la tonalité est une **hiérarchie**, pas un stock de notes.
 
-C'est la **gamme mineure naturelle** (*natural minor*, *Aeolian*). [▶](#melodie=La3,Si,Do,Ré,Mi,Fa,Sol,La) La mineur est le **relatif mineur** (*relative minor*) de Do majeur : même armure, mêmes notes.
+**À écouter** : sur chaque ligne, les deux exemples n'utilisent que les touches blanches. Seule la maison change.
+
+| Expérience | Maison = Do (majeur) | Maison = La (mineur) | Ce qu'il faut remarquer |
+|---|---|---|---|
+| **1. La gamme** | Do Ré Mi Fa Sol La Si Do [▶](#melodie=Do4,Ré,Mi,Fa,Sol,La,Si,Do5) | La Si Do Ré Mi Fa Sol La [▶](#melodie=La3,Si,Do,Ré,Mi,Fa,Sol,La) | Les mêmes 7 notes, mais un autre point de départ et d'arrivée |
+| **2. La même mélodie**, avec une autre main gauche | Main gauche : **Do + Sol**<br>Main droite : Mi Ré Do Ré Mi Sol Mi Do [▶](#melodie=~Do3,~Sol3,Mi4,Ré,Do,Ré,Mi,Sol,Mi,Do@0.55) | Main gauche : **La + Mi**<br>Main droite : Mi Ré Do Ré Mi Sol Mi Do [▶](#melodie=~La2,~Mi3,Mi4,Ré,Do,Ré,Mi,Sol,Mi,Do@0.55) | La mélodie est identique, mais elle paraît claire à gauche et mélancolique à droite |
+| **3. Les accords** | C F G C [▶](#accords=C,F,G,C) | Am Dm Em Am [▶](#accords=Am,Dm,Em,Am) | On part de la maison et on y revient : lumineux à gauche, sombre à droite |
+
+L'expérience 2 est la plus parlante. **Pour la jouer au piano :**
+
+- **Main gauche** : deux notes graves, gardées enfoncées pendant toute la mélodie. En majeur, Do + Sol (le Do une octave sous le Do du milieu). En mineur, La + Mi : toute la main glisse de deux touches blanches vers la gauche.
+- **Main droite** : la mélodie, autour du Do du milieu, strictement identique les deux fois.
+
+Seule la main gauche change, et c'est elle qui dit à l'oreille où se trouve la maison. Les notes de la mélodie changent alors de rôle : au-dessus de Do, la dernière note (Do) est la maison, et la mélodie semble terminée ; au-dessus de La, ce même Do devient la tierce mineure, d'où la mélancolie.
+
+Cette gamme de La à La, sur les touches blanches, s'appelle la **gamme mineure naturelle** (*natural minor*, *Aeolian*). [▶](#melodie=La3,Si,Do,Ré,Mi,Fa,Sol,La) La mineur est le **relatif mineur** (*relative minor*) de Do majeur : même armure, mêmes notes.
 
 ```
    Majeur :  T  T  ½  T  T  T  ½     → 0 2 4 5 7 9 11
